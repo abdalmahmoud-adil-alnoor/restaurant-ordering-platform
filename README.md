@@ -17,3 +17,7 @@ This repository contains the Restaurant Ordering Platform project package (`rest
 ## Credit
 
 Created by **Abdalmahmoud** ([@abdalmahmoud-adil-alnoor](https://github.com/abdalmahmoud-adil-alnoor)).
+
+## Portfolio
+
+Project page: [Restaurant Ordering Platform by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/restaurant-ordering-platform/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/restaurant-ordering-platform/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
