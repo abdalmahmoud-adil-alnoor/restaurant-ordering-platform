@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Ordering Platform | Abdalmahmoud Adil Alnoor Suliman</title>
+<meta name="description" content="Premium bilingual restaurant ordering platform with menu, cart, kitchen display, reservations, loyalty and analytics. Developed by Abdalmahmoud Adil Alnoor Suliman.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="#" data-nav="home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="2" opacity=".65"/><path d="M17 24c2-4 12-4 14 0-2 4-12 4-14 0Z" fill="currentColor"/></svg>
+    </span>
+    <span class="brand-text"><strong id="brandName">Saffron House</strong><small id="brandSub">Restaurant Ordering Platform</small></span>
+  </a>
+  <nav class="main-nav" id="mainNav" aria-label="Main"></nav>
+  <div class="top-actions">
+    <button class="icon-btn" id="notifyBtn" type="button" aria-label="Notifications">
+      <svg viewBox="0 0 24 24"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16l-2-3ZM10 21a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span class="badge" id="notifyBadge" hidden>0</span>
+    </button>
+    <button class="pill-btn" id="langBtn" type="button">العربية</button>
+    <button class="pill-btn ghost" id="authBtn" type="button">Sign in</button>
+    <button class="cart-btn" id="cartBtn" type="button">
+      <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.2a1.8 1.8 0 0 0 1.8 1.4h8.9a1.8 1.8 0 0 0 1.8-1.4L21.5 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="21" r="1.4" fill="currentColor"/><circle cx="18" cy="21" r="1.4" fill="currentColor"/></svg>
+      <span id="cartLabel">Cart</span><span class="badge light" id="cartBadge">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<footer class="footer">
+  <div>
+    <strong id="footBrand">Saffron House</strong>
+    <p id="footText">Premium restaurant ordering with kitchen display, table reservations, loyalty and live analytics. Demo data, prices in SAR include VAT.</p>
+  </div>
+  <div class="foot-credit">
+    <span id="footDevLabel">Developed by</span>
+    <strong>Abdalmahmoud Adil Alnoor Suliman</strong>
+    <span dir="rtl" lang="ar">عبدالمحمود عادل النور سليمان</span>
+  </div>
+</footer>
+
+<div class="drawer-wrap" id="cartWrap" hidden>
+  <div class="scrim" data-close-cart></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Cart">
+    <div class="drawer-head"><h2 id="drawerTitle">Your order</h2><button class="icon-btn" data-close-cart type="button" aria-label="Close">×</button></div>
+    <div id="cartBody"></div>
+  </aside>
+</div>
+
+<div class="modal-wrap" id="modalWrap" hidden>
+  <div class="scrim" data-close-modal></div>
+  <div class="modal" role="dialog" aria-modal="true"><button class="icon-btn modal-x" data-close-modal type="button" aria-label="Close">×</button><div id="modalBody"></div></div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+<script src="config.js"></script>
+<script src="seed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
